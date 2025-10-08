@@ -1,0 +1,15 @@
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: central-service
+              uri: http://localhost:8081
+              predicates:
+                - Path=/central/**
+              filters:
+                - AuthenticationFilter
+
+server:
+  port: 8088

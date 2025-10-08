@@ -1,0 +1,7 @@
+server:
+  port: 8081
+
+jwt:
+  secret: mysecretkeymysecretkeymysecretkey1234
+  expiration: 3600000000
+
